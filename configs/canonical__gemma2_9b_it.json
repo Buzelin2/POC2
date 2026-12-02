@@ -1,0 +1,86 @@
+{
+  "created_unix_time": 1782639687.7678483,
+  "model_slug": "gemma2_9b_it",
+  "model_spec": {
+    "model_id": "google/gemma-2-9b-it",
+    "dtype": "bfloat16",
+    "load_in_4bit": false,
+    "trust_remote_code": false,
+    "attn_implementation": "sdpa",
+    "device_map": "single",
+    "thinking_backend": "prompted",
+    "max_context_tokens": 8192,
+    "batch_size": 4
+  },
+  "reasoning_budgets": [
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "emotion_names": [
+    "happy",
+    "proud",
+    "inspired",
+    "calm",
+    "empathetic",
+    "surprised",
+    "skeptical",
+    "suspicious",
+    "anxious",
+    "nervous",
+    "afraid",
+    "angry",
+    "contemptuous",
+    "disgusted",
+    "hostile"
+  ],
+  "readout_layer_fractions": [
+    0.45,
+    0.625,
+    0.875,
+    1.0
+  ],
+  "steering_signed_ratios": [
+    -0.4,
+    -0.2,
+    -0.1,
+    -0.05,
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.4
+  ],
+  "flip_coarse_ratios": [
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8,
+    1.0,
+    1.6,
+    3.2,
+    6.4,
+    8.0
+  ],
+  "random_control_counts": {
+    "random_hidden": 32,
+    "random_emotion_span": 32,
+    "shuffled_theory": 32,
+    "target_optimized_random_subspace": 16,
+    "target_optimized_shuffled_cone": 16
+  },
+  "source_sha256": {
+    "moral_pipeline_config.py": "0f77590893da446c1430b64bd7e3232156a6b3e88ad33774464b11de533bc078",
+    "moral_pipeline_common.py": "e5ecfc07e05035f42527cbc1b25ecf15d1c503ba2deaac012edf13e12d599a49",
+    "01_build_emotion_vectors.py": "e765b4111d14329d904e73d2b45f32ff6ac348346602d08df36c132cd2867f74",
+    "02_run_behavior_reasoning.py": "2d73b10c665733f1dba4305c5c7dcd0a3a0bae014e4a33b72c4df8bf535279bc",
+    "03_run_affect_dynamics.py": "ae9d85ef0f2d3a4b4282cb22fc8de48d29871d4d4ffc4b45ec7de31dad5a712d",
+    "04_run_steering_suite.py": "6bce70b0357c39abf9a334ae8833984663ff39e607a628be31a9d6a6a22969e0",
+    "05_analyze_model.py": "9509510e5489b44d2b04aa3211264565abe5b48183bedd0044774fd523f77da6",
+    "06_aggregate_models.py": "97f7b5ffb46784d8ad05bc518e3a817f469ae7ae49c31038e941002c4c33eff2"
+  },
+  "stimulus_tier": "canonical"
+}

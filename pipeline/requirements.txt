@@ -1,0 +1,9 @@
+torch>=2.2
+transformers>=4.51
+accelerate>=1.0
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+tqdm>=4.66
+matplotlib>=3.8
+bitsandbytes>=0.43; platform_system == "Linux"

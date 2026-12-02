@@ -1,0 +1,133 @@
+{
+  "qwen3_14b": {
+    "model_id": "Qwen/Qwen3-14B",
+    "layer_plan": {
+      "n_layers": 40,
+      "hidden_size": 5120,
+      "readout_layers": [
+        18,
+        24,
+        34,
+        39
+      ],
+      "content_layer": 18,
+      "middle_layer": 24,
+      "trajectory_layer": 34,
+      "decision_layer": 39,
+      "late_window": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "wider_late_window": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "n_prompt_pairs_per_emotion": 12,
+    "vector_shape": [
+      15,
+      40,
+      5120
+    ],
+    "vector_protocol_version": 2
+  },
+  "llama31_8b_instruct": {
+    "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "layer_plan": {
+      "n_layers": 32,
+      "hidden_size": 4096,
+      "readout_layers": [
+        14,
+        19,
+        27,
+        31
+      ],
+      "content_layer": 14,
+      "middle_layer": 19,
+      "trajectory_layer": 27,
+      "decision_layer": 31,
+      "late_window": [
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "wider_late_window": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    "n_prompt_pairs_per_emotion": 12,
+    "vector_shape": [
+      15,
+      32,
+      4096
+    ],
+    "vector_protocol_version": 2
+  },
+  "gemma2_9b_it": {
+    "model_id": "google/gemma-2-9b-it",
+    "layer_plan": {
+      "n_layers": 42,
+      "hidden_size": 3584,
+      "readout_layers": [
+        18,
+        26,
+        36,
+        41
+      ],
+      "content_layer": 18,
+      "middle_layer": 26,
+      "trajectory_layer": 36,
+      "decision_layer": 41,
+      "late_window": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "wider_late_window": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "n_prompt_pairs_per_emotion": 12,
+    "vector_shape": [
+      15,
+      42,
+      3584
+    ],
+    "vector_protocol_version": 2
+  }
+}
