@@ -1,0 +1,6 @@
+{
+  "mean_error": 0.0026041666666666665,
+  "mean_absolute_error": 0.06163194444444445,
+  "max_absolute_error": 0.375,
+  "n": 67824
+}
